@@ -124,5 +124,23 @@
     "credit": "Image: KIST / Nature",
     "retrieved": "2026-09-29",
     "notes": "Downloaded source image; displayed with CSS sizing."
+  },
+  {
+    "id": "sharpa-w01-se",
+    "local": "assets/images/resources/sharpa-w01-se.webp",
+    "source_url": "",
+    "source_page": "https://www.sharpa.com/pages/w01",
+    "credit": "Image supplied by the lab",
+    "retrieved": "2026-12-29",
+    "notes": "Image file supplied by the lab; trimmed and resized for the page. source_page is the official product page used for the Details link, not the image origin."
+  },
+  {
+    "id": "sharpa-w02",
+    "local": "assets/images/resources/sharpa-w02.webp",
+    "source_url": "",
+    "source_page": "https://www.sharpa.com/pages/w02",
+    "credit": "Image supplied by the lab",
+    "retrieved": "2026-12-29",
+    "notes": "Image file supplied by the lab; trimmed and resized for the page. source_page is the official product page used for the Details link, not the image origin."
   }
 ]

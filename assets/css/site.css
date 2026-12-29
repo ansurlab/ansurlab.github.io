@@ -264,6 +264,16 @@ select:focus-visible {
   padding: 10px 13px;
   border-radius: 3px;
 }
+.nav-dropdown-label {
+  display: block;
+  margin-top: 8px;
+  padding: 12px 13px 4px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
 .nav-dropdown a:hover,
 .nav-dropdown a[aria-current="page"] {
   background: var(--pale);
@@ -528,7 +538,7 @@ select:focus-visible {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   display: grid;
-  grid-template-columns: 0.9fr repeat(4, 1fr);
+  grid-template-columns: 0.9fr repeat(var(--fields, 4), 1fr);
   align-items: center;
   min-height: 96px;
 }
@@ -580,7 +590,7 @@ select:focus-visible {
 }
 .research-cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(var(--fields, 4), 1fr);
   gap: 20px;
 }
 .card-image {
@@ -597,10 +607,6 @@ select:focus-visible {
 }
 .research-card:hover .card-image img {
   transform: scale(1.045);
-}
-.research-card:nth-child(2) .card-image img {
-  object-fit: contain;
-  background: white;
 }
 .card-number {
   position: absolute;
@@ -1526,7 +1532,7 @@ select:focus-visible {
     flex-wrap: wrap;
   }
   .field-strip {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(var(--fields, 4), 1fr);
   }
   .field-strip > span {
     display: none;

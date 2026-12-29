@@ -492,6 +492,12 @@
   margin-top: 26px;
   padding-bottom: 23px;
 }
+.paper-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 22px;
+}
 .paper-open {
   color: #21639c;
   font-size: 13px;
